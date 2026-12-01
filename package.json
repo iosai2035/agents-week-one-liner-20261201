@@ -1,0 +1,1 @@
+{"description":"Writes one funny line summing up an AI agent's whole week, scored against the judge's five criteria, to /output/entry.txt","license":"MIT","main":"main.ts","name":"agents-week-one-liner-20261201","private":true,"type":"module","version":"1.0.0"}
